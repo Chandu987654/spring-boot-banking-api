@@ -1036,23 +1036,7 @@ Potential future improvements include:
 
 ---
 
-## Repository
 
-GitHub:
-
-```text
-https://github.com/Abhishek-Savita-3012/spring-boot-banking-application
-```
-
----
-
-## Author
-
-**Abhishek Savita**
-
-GitHub: `Abhishek-Savita-3012`
-
----
 
 ## Disclaimer
 
